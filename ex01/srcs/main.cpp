@@ -6,7 +6,7 @@
 
 int main()
 {
- std::cout << "\n--------------------------------" << std::endl;
+    std::cout << "\n--------------------------------" << std::endl;
     std::cout << "|       DEEP COPY TEST         |" << std::endl;
     std::cout << "--------------------------------\n" << std::endl;
 
