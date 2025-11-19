@@ -14,10 +14,9 @@ Cat& Cat::operator=(const Cat& other) {
     if (this != &other)
         Animal::operator=(other);
     return *this;
-
 }
 
-void Cat::makeSound() const {
+void Cat::makeSound(void) const {
     std::cout << this->getType() << ": **Meow** :3" << std::endl;
 }
 

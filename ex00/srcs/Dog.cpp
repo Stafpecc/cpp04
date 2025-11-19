@@ -15,10 +15,9 @@ Dog& Dog::operator=(const Dog& other) {
     if (this != &other)
         Animal::operator=(other);
     return *this;
-
 }
 
-void Dog::makeSound() const {
+void Dog::makeSound(void) const {
     std::cout << this->getType() << ": **Waf** :o" << std::endl;
 }
 

@@ -35,6 +35,8 @@
         "utility": "cpp",
         "initializer_list": "cpp",
         "iosfwd": "cpp",
+        "iostream": "cpp",
+        "istream": "cpp",
         "limits": "cpp",
         "new": "cpp",
         "numbers": "cpp",
@@ -43,8 +45,6 @@
         "span": "cpp",
         "stdexcept": "cpp",
         "streambuf": "cpp",
-        "typeinfo": "cpp",
-        "iostream": "cpp",
-        "istream": "cpp"
+        "typeinfo": "cpp"
     }
 }

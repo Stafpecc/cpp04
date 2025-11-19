@@ -12,14 +12,14 @@ class Animal
 		Animal(const Animal &other);
 		Animal& operator=(const Animal& other);
 
-		virtual void makeSound() const;
+		virtual void makeSound(void) const;
 		std::string getType() const;
 		void setType(std::string animal);
 
 		virtual ~Animal();
 
 	protected:
-		std::string type;
+		std::string type_;
 };
 
 #endif /* ANIMAL_HPP */

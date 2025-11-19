@@ -1,11 +1,10 @@
 override SRC_DIR := srcs
 
-override NAME := CLAPTRAP
-
-override CLAPTRAP_SRC := \
+override POLYMORPHISM_SRC := \
 	main \
 	Animal \
 	Cat \
 	Dog \
+	Wrong \
 
-override SRCS := $(addprefix $(SRC_DIR)/, $(addsuffix .cpp, $(CLAPTRAP_SRC)))
+override SRCS := $(addprefix $(SRC_DIR)/, $(addsuffix .cpp, $(POLYMORPHISM_SRC)))
